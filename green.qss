@@ -1,0 +1,78 @@
+* {
+    border: none;
+    color: #E8F0E8;
+    background-color: #061f10;
+}
+#frame {
+    background-color: transparent;
+    border: none;
+    max-width:640px;
+    min-width:640px;
+    padding: 10px;
+}
+#inputLine {
+    border-radius: 8px;
+    border: 2px solid #104425;
+    color: #FFFFFF;
+    font-size: 26px;
+    padding: 8px;
+    selection-background-color: #104425;
+    selection-color: #FFFFFF;
+}
+#settingsButton {
+    background-color: transparent;
+    color: #6F9E6A;
+    max-height: 13px;
+    max-width: 13px;
+    min-height: 13px;
+    min-width: 13px;
+    padding: 16px;
+}
+QListView {
+    border-radius: 8px;
+    border: 1px solid #104425;
+    color: #6F9E6A;
+    margin-top: 4px;
+    selection-background-color: #104425;
+    selection-color: #FFFFFF;
+}
+QListView::item {
+    border-radius: 6px;
+    padding: 4px;
+}
+QListView::item:selected {
+    background-color: #104425;
+}
+QListView#resultsList {
+    font-size: 20px;
+    icon-size: 34px;
+    padding: 4px 8px 4px 8px;
+}
+QListView#resultsList::item {
+    margin: 4px 0px 4px 0px;
+    height: 44px;
+}
+QListView#actionList {
+    font-size: 16px;
+    padding: 6px 8px 6px 8px;
+}
+QListView#actionList::item {
+    margin: 2px 0px 2px 0px;
+}
+QListView QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical,
+QListView QScrollBar::up-arrow:vertical, QScrollBar::down-arrow:vertical,
+QListView QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical {
+    background: transparent;
+    border: 0px;
+    height: 0px;
+    width: 0px;
+}
+QListView QScrollBar:vertical {
+    background: transparent;
+    margin: 8px 0px 8px 0px;
+    width: 2px;
+}
+QListView QScrollBar::handle:vertical {
+    background: #104425;
+    min-height: 24px;
+}
